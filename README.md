@@ -1,4 +1,4 @@
-# Plugins
+# Main Repo
 
 Dalamud plugins for Final Fantasy XIV.
 
@@ -8,5 +8,5 @@ Dalamud plugins for Final Fantasy XIV.
 ## Repository
 
 ```
-https://raw.githubusercontent.com/ais-ww/Plugins/main/repo.json
+https://raw.githubusercontent.com/ais-ww/MainRepo/main/repo.json
 ```
