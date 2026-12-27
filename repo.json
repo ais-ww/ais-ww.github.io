@@ -23,7 +23,7 @@
     "Author": "Ais",
     "Name": "PFPinger",
     "InternalName": "PFPinger",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.2.1.0",
     "Description": "Sends you a Discord message about your Party Finder group status while you're away.\n\nType /pfp to turn it on. It switches off after each duty.",
     "Punchline": "Discord notifications for your Party Finder group.",
     "ApplicableVersion": "any",
@@ -38,6 +38,6 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/ais-ww/PFPinger/main/release/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/ais-ww/PFPinger/main/release/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/ais-ww/PFPinger/main/release/latest.zip",
-    "LastUpdate": 1798386139
+    "LastUpdate": 1798387846
   }
 ]
