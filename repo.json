@@ -3,7 +3,7 @@
     "Author": "Ais",
     "Name": "Auto Undercut",
     "InternalName": "AutoUndercut",
-    "AssemblyVersion": "0.3.2.0",
+    "AssemblyVersion": "0.3.3.0",
     "Description": "Checks the marketboard for every item your retainers are selling and sets your price just below the cheapest one.\nComes with several options, including an automatic run on a timer.",
     "Punchline": "Undercut all your retainer listings with one click.",
     "ApplicableVersion": "any",
@@ -17,7 +17,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/ais-ww/AutoUndercut/main/release/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/ais-ww/AutoUndercut/main/release/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/ais-ww/AutoUndercut/main/release/latest.zip",
-    "LastUpdate": 1798340903
+    "LastUpdate": 1798465724
   },
   {
     "Author": "Ais",
