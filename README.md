@@ -4,6 +4,7 @@ Dalamud plugins for Final Fantasy XIV.
 
 - [Auto Undercut](https://github.com/ais-ww/AutoUndercut)
 - [PFPinger](https://github.com/ais-ww/PFPinger)
+- [Who Was That?](https://github.com/ais-ww/WhoWasThat)
 
 ## Repository
 
