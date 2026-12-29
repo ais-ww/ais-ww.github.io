@@ -44,9 +44,9 @@
     "Author": "Ais",
     "Name": "Who Was That?",
     "InternalName": "WhoWasThat",
-    "AssemblyVersion": "0.1.1.0",
-    "Description": "Always forgetting who that person in your friend list is? See their old names.\n\nRight-click a friend and see their name history.",
-    "Punchline": "Always forgetting who that person in your friend list is?",
+    "AssemblyVersion": "0.1.2.0",
+    "Description": "Right-click a friend and see their name history.",
+    "Punchline": "Always forgetting who that person in your friend list is? See their old names.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -59,6 +59,6 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/ais-ww/WhoWasThat/main/release/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/ais-ww/WhoWasThat/main/release/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/ais-ww/WhoWasThat/main/release/latest.zip",
-    "LastUpdate": 1798553323
+    "LastUpdate": 1798553606
   }
 ]
