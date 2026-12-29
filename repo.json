@@ -45,7 +45,7 @@
     "Name": "Who Was That?",
     "InternalName": "WhoWasThat",
     "AssemblyVersion": "0.1.2.0",
-    "Description": "Right-click a friend and see their name history.\n\nTracking starts automatically as soon as you install the plugin.",
+    "Description": "Tracking starts automatically as soon as you install the plugin.\n\nRight-click a friend to see their name history.",
     "Punchline": "Always forgetting who that person in your friend list is? See their old names.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -59,6 +59,6 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/ais-ww/WhoWasThat/main/release/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/ais-ww/WhoWasThat/main/release/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/ais-ww/WhoWasThat/main/release/latest.zip",
-    "LastUpdate": 1798553744
+    "LastUpdate": 1798553762
   }
 ]
