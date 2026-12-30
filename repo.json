@@ -39,5 +39,26 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/ais-ww/PFPinger/main/release/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/ais-ww/PFPinger/main/release/latest.zip",
     "LastUpdate": 1798638550
+  },
+  {
+    "Author": "Ais",
+    "Name": "Who Was That?",
+    "InternalName": "WhoWasThat",
+    "AssemblyVersion": "0.1.3.0",
+    "Description": "Tracking starts automatically as soon as you install the plugin.\n\nRight-click a friend to see their name history.",
+    "Punchline": "Always forgetting who that person in your friend list is? See their old names.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "friend list",
+      "name history",
+      "social"
+    ],
+    "RepoUrl": "https://github.com/ais-ww/WhoWasThat",
+    "IconUrl": "https://raw.githubusercontent.com/ais-ww/WhoWasThat/main/images/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/ais-ww/WhoWasThat/main/release/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/ais-ww/WhoWasThat/main/release/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/ais-ww/WhoWasThat/main/release/latest.zip",
+    "LastUpdate": 1798556442
   }
 ]
