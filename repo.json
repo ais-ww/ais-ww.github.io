@@ -24,7 +24,7 @@
     "Name": "BiS Gear",
     "InternalName": "BiSGear",
     "AssemblyVersion": "0.3.1.0",
-    "Description": "Show the best in slot gear for your job, with materia and consumables, and see where to get each piece.\nSets come from The Balance, XivGear and Etro.\n\nType /bis to open it.",
+    "Description": "Display the best in slot gear for your job, with materia and consumables, and see where to get each piece.\nSets come from The Balance, XivGear and Etro.\n\nType /bis to open it.",
     "Punchline": "Shows best in slot sets for every job, directly in game.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
