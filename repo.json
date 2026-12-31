@@ -23,7 +23,7 @@
     "Author": "Ais",
     "Name": "BiS Gear",
     "InternalName": "BiSGear",
-    "AssemblyVersion": "0.3.4.0",
+    "AssemblyVersion": "0.3.5.0",
     "Description": "Display the best in slot gear for your job, including materia and consumables, and see where to get each piece.\n\nType /bis to open it.\n\nSets come from The Balance (https://www.thebalanceffxiv.com/)",
     "Punchline": "Display best in slot sets for every job, directly in game.",
     "ApplicableVersion": "any",
@@ -38,7 +38,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/ais-ww/BiSGear/main/release/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/ais-ww/BiSGear/main/release/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/ais-ww/BiSGear/main/release/latest.zip",
-    "LastUpdate": 1798679281
+    "LastUpdate": 1798679992
   },
   {
     "Author": "Ais",
